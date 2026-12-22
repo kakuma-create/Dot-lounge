@@ -1,0 +1,5 @@
+{
+ "name":"dot-lounge","main":"src/index.ts","compatibility_date":"2026-05-15",
+ "assets":{"directory":"./dist","binding":"ASSETS","run_worker_first":true},
+ "d1_databases":[{"binding":"DB","database_name":"dot-lounge","database_id":"REPLACE_WITH_D1_ID"}]
+}
